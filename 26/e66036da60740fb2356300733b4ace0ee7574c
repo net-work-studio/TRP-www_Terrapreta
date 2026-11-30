@@ -1,0 +1,20 @@
+src/app/(frontend)/_sections/logos.tsx
+  s_40524c9b8dbf1f::t_cf0149c54ae0c1 1,81-82
+  s_40524c9b8dbf1f::t_88ccdb121877f2 83
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "26e66036da60740fb2356300733b4ace0ee7574c",
+  "prompts": {},
+  "sessions": {
+    "s_40524c9b8dbf1f": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a22d13-257f-7ac3-aa72-1101f14beaad",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "az3ta <24527778+az3ta@users.noreply.github.com>"
+    }
+  }
+}
