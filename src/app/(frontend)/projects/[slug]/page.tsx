@@ -1,7 +1,7 @@
 import { Minus } from "lucide-react";
 import type { Metadata } from "next";
-import { notFound } from "next/navigation";
 import { PortableText } from "next-sanity";
+import { notFound } from "next/navigation";
 import ArticleContent from "@/components/shared/article-content";
 import { BreadcrumbJsonLd } from "@/components/shared/breadcrumb-json-ld";
 import { ProjectJsonLd } from "@/components/shared/project-json-ld";

@@ -8,7 +8,7 @@ type JsonLdProps = {
 export function JsonLd({ data, id }: JsonLdProps) {
   return (
     <script
-      // biome-ignore lint/security/noDangerouslySetInnerHtml: Escaping every < prevents CMS content from closing the JSON-LD script.
+      // oxlint-disable-next-line react/no-danger -- Escaping every < prevents CMS content from closing the JSON-LD script.
       dangerouslySetInnerHTML={{
         __html: JSON.stringify(stegaClean(data)).replace(/</g, "\\u003c"),
       }}

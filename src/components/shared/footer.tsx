@@ -1,5 +1,5 @@
-import Link from "next/link";
 import type { StegaBranded } from "next-sanity";
+import Link from "next/link";
 import Mark from "@/components/brand/mark";
 import { buttonVariants } from "@/components/ui/button";
 import SanityImage from "@/components/ui/sanity-image";

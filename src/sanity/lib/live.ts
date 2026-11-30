@@ -2,13 +2,13 @@
 // Before using it, import and render "<SanityLive />" in your layout, see
 // https://github.com/sanity-io/next-sanity#live-content-api for more information.
 
-import { cookies, draftMode } from "next/headers";
 import type { QueryParams } from "next-sanity";
 import {
   defineLive,
   type LivePerspective,
   resolvePerspectiveFromCookies,
 } from "next-sanity/live";
+import { cookies, draftMode } from "next/headers";
 import { createElement, type ReactNode, Suspense } from "react";
 import { browserToken, serverToken } from "@/sanity/lib/token";
 import { client } from "./client";

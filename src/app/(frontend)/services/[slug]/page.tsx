@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
+import { PortableText } from "next-sanity";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { PortableText } from "next-sanity";
 import { ServiceClients } from "@/components/features/service-clients";
 import { BreadcrumbJsonLd } from "@/components/shared/breadcrumb-json-ld";
 import { JsonLd } from "@/components/shared/json-ld";

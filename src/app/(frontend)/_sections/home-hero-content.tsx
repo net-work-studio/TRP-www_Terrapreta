@@ -1,12 +1,12 @@
 import { ArrowDownIcon } from "lucide-react";
-import Image from "next/image";
-import Link from "next/link";
 import {
   PortableText,
   type PortableTextComponents,
   type StegaBranded,
   stegaClean,
 } from "next-sanity";
+import Image from "next/image";
+import Link from "next/link";
 import { buttonVariants } from "@/components/ui/button";
 import SanityImage from "@/components/ui/sanity-image";
 import { getInternalPageHref } from "@/lib/internal-page";
@@ -24,11 +24,11 @@ const headingComponents: Partial<PortableTextComponents> = {
 function isCompleteHero(hero: Hero | null | undefined): hero is Hero {
   return Boolean(
     hasSanityImage(hero?.image) &&
-      stegaClean(hero?.image?.altContent)?.trim() &&
-      stegaClean(hero?.description)?.trim() &&
-      hero?.heading?.some((block) =>
-        block.children?.some((span) => stegaClean(span.text)?.trim())
-      )
+    stegaClean(hero?.image?.altContent)?.trim() &&
+    stegaClean(hero?.description)?.trim() &&
+    hero?.heading?.some((block) =>
+      block.children?.some((span) => stegaClean(span.text)?.trim())
+    )
   );
 }
 

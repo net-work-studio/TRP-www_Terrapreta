@@ -6,8 +6,8 @@
 
 import { visionTool } from "@sanity/vision";
 import { defineConfig } from "sanity";
-import { presentationTool } from "sanity/presentation";
 import { media } from "sanity-plugin-media";
+import { presentationTool } from "sanity/presentation";
 import Mark from "@/components/brand/mark";
 import { resolve } from "@/sanity/presentation/resolve";
 // Go to https://www.sanity.io/docs/api-versioning to learn how API versioning works

@@ -53,6 +53,7 @@ async function getSanityRedirects(): Promise<NextRedirect[]> {
 
 const nextConfig: NextConfig = {
   cacheComponents: true,
+  partialPrefetching: false,
   cacheLife: { default: sanity },
   images: {
     loader: "custom",
