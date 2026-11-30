@@ -1,3 +1,4 @@
+import { cacheLife } from "next/cache";
 import SanityImage from "@/components/ui/sanity-image";
 import { getSanityImageWidthForHeight } from "@/sanity/lib/image";
 import {
@@ -76,6 +77,9 @@ async function CachedLogos({ perspective, stega }: SanityFetchOptions) {
     perspective,
     stega,
   });
+
+  // Refresh the ticker even when no browser receives the Sanity Live event.
+  cacheLife({ revalidate: 300, expire: 600 });
 
   return <LogosContent logos={logos} />;
 }
