@@ -1,4 +1,4 @@
-import { pathToRegexp } from "path-to-regexp";
+import { getPathMatch } from "next/dist/shared/lib/router/utils/path-match";
 import type { REDIRECTS_QUERY_RESULT } from "@/sanity/types";
 
 export const LEGACY_REDIRECTS = [
@@ -71,7 +71,8 @@ export const LEGACY_REDIRECTS = [
 export function isRedirectSource(path: string, sources: string[]): boolean {
   return sources.some((source) => {
     try {
-      return pathToRegexp(source).test(path);
+      // Use the same pattern syntax as redirects() in Next.js.
+      return getPathMatch(source)(path) !== false;
     } catch {
       return source === path;
     }

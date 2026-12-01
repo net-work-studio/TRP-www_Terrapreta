@@ -7,7 +7,7 @@ import {
   type SanityImageSourceInput,
 } from "./image-source";
 
-// biome-ignore lint/performance/noBarrelFile: Keep image metadata and URL helpers available through the shared image API.
+// Keep image metadata and URL helpers available through the shared image API.
 export {
   getBlurDataUrl,
   getSanityImageAlt,

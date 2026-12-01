@@ -1,0 +1,35 @@
+{
+  "$schema": "./node_modules/oxlint/configuration_schema.json",
+  "plugins": [
+    "eslint",
+    "typescript",
+    "unicorn",
+    "oxc",
+    "import",
+    "react",
+    "jsx-a11y",
+    "nextjs"
+  ],
+  "env": {
+    "browser": true,
+    "node": true
+  },
+  "categories": {
+    "correctness": "error"
+  },
+  "ignorePatterns": [
+    ".agents/**",
+    "sanity.cli.ts",
+    "src/app/(backend)/admin/**",
+    "src/sanity/types.ts"
+  ],
+  "rules": {
+    "eslint/no-console": "warn",
+    "jsx-a11y/prefer-tag-over-role": "warn",
+    "react/exhaustive-deps": "error",
+    "react/no-danger": "error",
+    "react/rules-of-hooks": "error",
+    "typescript/consistent-type-imports": "error",
+    "typescript/no-explicit-any": "warn"
+  }
+}

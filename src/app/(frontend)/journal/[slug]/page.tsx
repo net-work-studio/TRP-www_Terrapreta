@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
-import { notFound } from "next/navigation";
 import { PortableText } from "next-sanity";
+import { notFound } from "next/navigation";
 import {
   getJournalAuthors,
   JournalByline,

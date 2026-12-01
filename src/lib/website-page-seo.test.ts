@@ -13,9 +13,8 @@ import {
 // Metadata's image builder needs a project configuration even for fallback images.
 process.env.NEXT_PUBLIC_SANITY_PROJECT_ID ??= "example";
 process.env.NEXT_PUBLIC_SANITY_DATASET ??= "production";
-const { generateMetadata, generateWebsitePageMetadata } = await import(
-  "./metadata"
-);
+const { generateMetadata, generateWebsitePageMetadata } =
+  await import("./metadata");
 
 const EMPTY_SEO = {
   metaTitle: null,

@@ -5,8 +5,7 @@ import type { ScriptHTMLAttributes } from "react";
 import { JsonLd } from "@/components/shared/json-ld";
 import { SITE_DEFAULTS } from "@/lib/constants";
 
-interface LegacyPlausibleScriptProps
-  extends ScriptHTMLAttributes<HTMLScriptElement> {
+interface LegacyPlausibleScriptProps extends ScriptHTMLAttributes<HTMLScriptElement> {
   "data-domain": string;
   "data-api": string;
 }
