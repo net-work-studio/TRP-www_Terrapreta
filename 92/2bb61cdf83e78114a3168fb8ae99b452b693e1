@@ -1,0 +1,24 @@
+src/sanity/vision.test.ts
+  s_b20d3812b21408::t_6d4ba0e6e5874b 1-14
+package.json
+  s_b20d3812b21408::t_6e1ff2edc34a35 60
+  s_b20d3812b21408::t_fb29681724e603 59,61-63
+bun.lock
+  s_b20d3812b21408::t_af6c3a526c2864 49-53
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "922bb61cdf83e78114a3168fb8ae99b452b693e1",
+  "prompts": {},
+  "sessions": {
+    "s_b20d3812b21408": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a23608-5774-7a63-aa98-8760267943e3",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "az3ta <24527778+az3ta@users.noreply.github.com>"
+    }
+  }
+}
