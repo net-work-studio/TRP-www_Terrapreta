@@ -1,3 +1,5 @@
+"$schema" = "https://open-api.netlify.com/netlify.schema.json"
+
 [[redirects]]
 from = "https://terrapreta.xyz/*"
 to = "https://terrapreta.it/:splat"
@@ -11,9 +13,10 @@ status = 308
 force = true
 
 [build]
-command = "bun install --frozen-lockfile && bun run build"
+# Prune stale nested dependencies from restored node_modules.
+command = "bun install --frozen-lockfile --force && bun run build"
 ignore = "node ./scripts/netlify-ignore-build.mjs"
 publish = ".next"
 
   [build.environment]
-  BUN_VERSION = "1.3.3"
+  BUN_VERSION = "1.4.5"

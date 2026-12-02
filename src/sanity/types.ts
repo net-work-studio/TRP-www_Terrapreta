@@ -762,6 +762,44 @@ export type Tag = {
   slug: Slug;
 };
 
+export type SanityReleaseMetadata = {
+  _type: "sanity.releaseMetadata";
+  title?: string;
+  description?: string;
+  releaseType: "asap" | "scheduled" | "undecided";
+  intendedPublishAt?: string;
+  cardinality?: "many" | "one";
+};
+
+export type SystemRelease = {
+  _id: string;
+  _type: "system.release";
+  _createdAt: string;
+  _updatedAt: string;
+  _rev: string;
+  name?: string;
+  state?:
+    | "active"
+    | "archiving"
+    | "unarchiving"
+    | "archived"
+    | "published"
+    | "publishing"
+    | "scheduled"
+    | "scheduling";
+  error?: {
+    message?: string;
+  };
+  publishAt?: string;
+  publishedAt?: string;
+  metadata?: SanityReleaseMetadata;
+  finalDocumentStates?: Array<{
+    id?: string;
+    _key: string;
+  }>;
+  userId?: string;
+};
+
 export type MediaFolderReference = {
   _ref: string;
   _type: "reference";
@@ -948,6 +986,8 @@ export type AllSanitySchemaTypes =
   | ContactPage
   | HomePage
   | Tag
+  | SanityReleaseMetadata
+  | SystemRelease
   | MediaFolderReference
   | MediaFolder
   | MediaTag
@@ -1142,6 +1182,13 @@ export type INTERNAL_PAGE_DESTINATION_QUERY_RESULT =
   | {
       _id: string;
       _type: "site";
+      slug: null;
+      publicationScope: "full";
+      hasImage: false;
+    }
+  | {
+      _id: string;
+      _type: "system.release";
       slug: null;
       publicationScope: "full";
       hasImage: false;
@@ -1881,6 +1928,18 @@ export type WEBSITE_PAGES_SITEMAP_QUERY_RESULT = Array<
         robotsIndex: "index" | "noindex" | null;
         canonicalUrl: string | null;
       } | null;
+    }
+  | {
+      _id: string;
+      destination: {
+        _id: string;
+        _type: "system.release";
+        slug: null;
+        publicationScope: "full";
+        hasImage: false;
+      };
+      _updatedAt: string;
+      seo: null;
     }
   | {
       _id: string;

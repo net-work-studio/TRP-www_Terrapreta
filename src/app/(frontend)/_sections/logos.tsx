@@ -25,8 +25,8 @@ function LogosContent({ logos }: { logos: ORGANIZATIONS_QUERY_RESULT | null }) {
         } =>
           Boolean(
             logo.name &&
-              logo.logoDark?.asset?.url &&
-              logo.logoDark.asset.url !== null
+            logo.logoDark?.asset?.url &&
+            logo.logoDark.asset.url !== null
           )
       )
       .map((logo) => (

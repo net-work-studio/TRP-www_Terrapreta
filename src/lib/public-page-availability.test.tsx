@@ -27,9 +27,8 @@ import type {
 process.env.NEXT_PUBLIC_SANITY_PROJECT_ID ??= "example";
 process.env.NEXT_PUBLIC_SANITY_DATASET ??= "production";
 const { default: PageGrid } = await import("@/components/layout/page-grid");
-const { HomeHeroContent } = await import(
-  "@/app/(frontend)/_sections/home-hero-content"
-);
+const { HomeHeroContent } =
+  await import("@/app/(frontend)/_sections/home-hero-content");
 
 const ASSET = {
   _id: "image-example-1200x800-webp",

@@ -1,5 +1,5 @@
-import Link from "next/link";
 import { type PortableTextComponents, stegaClean } from "next-sanity";
+import Link from "next/link";
 import { getInternalPageHref } from "@/lib/internal-page";
 import { PortableImage } from "./portable-image";
 import {

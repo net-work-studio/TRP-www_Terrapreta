@@ -1,0 +1,20 @@
+{
+  "$schema": "./node_modules/oxfmt/configuration_schema.json",
+  "printWidth": 80,
+  "trailingComma": "es5",
+  "sortPackageJson": false,
+  "sortImports": {
+    "newlinesBetween": false,
+    "partitionByNewline": true
+  },
+  "ignorePatterns": [
+    "**/*.md",
+    "**/*.toml",
+    ".agents/**",
+    "docs/audits/**",
+    "sanity.cli.ts",
+    "src/app/(backend)/admin/**",
+    "src/sanity/extract.json",
+    "src/sanity/types.ts"
+  ]
+}

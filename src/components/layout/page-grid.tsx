@@ -1,5 +1,5 @@
-import Link from "next/link";
 import { stegaClean } from "next-sanity";
+import Link from "next/link";
 import { AspectRatio } from "@/components/ui/aspect-ratio";
 import { Badge } from "@/components/ui/badge";
 import SanityImage from "@/components/ui/sanity-image";

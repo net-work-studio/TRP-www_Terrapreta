@@ -145,8 +145,8 @@ function ServicesContent({
             } =>
               Boolean(
                 service.name &&
-                  service.slug?.current &&
-                  hasSanityImage(service.mainImage)
+                service.slug?.current &&
+                hasSanityImage(service.mainImage)
               )
           )
           .map((service) => (

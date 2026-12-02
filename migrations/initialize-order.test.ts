@@ -1,6 +1,6 @@
 import { describe, expect, test } from "bun:test";
-import type { SanityDocument } from "@sanity/types";
 import { LexoRank } from "lexorank";
+import type { SanityDocument } from "sanity";
 import projectMigration from "./initialize-project-order";
 import serviceMigration from "./initialize-service-order";
 
@@ -17,7 +17,7 @@ async function collectMutations(
   migration: typeof projectMigration | typeof serviceMigration,
   documents: OrderedDocument[]
 ) {
-  // biome-ignore lint/suspicious/useAwait: The migration requires an async document stream.
+  // The migration requires an async document stream.
   async function* getDocuments() {
     for (const document of documents) {
       yield document as SanityDocument;
