@@ -1,0 +1,21 @@
+netlify.toml
+  s_b20d3812b21408::t_e693e719379b56 1-2,16-17
+README.md
+  s_b20d3812b21408::t_e693e719379b56 30-38
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "30029515e3cc72da6d53d3284ad06f62e93ec2f8",
+  "prompts": {},
+  "sessions": {
+    "s_b20d3812b21408": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a23608-5774-7a63-aa98-8760267943e3",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "az3ta <24527778+az3ta@users.noreply.github.com>"
+    }
+  }
+}
