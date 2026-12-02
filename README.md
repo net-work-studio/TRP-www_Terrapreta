@@ -27,3 +27,12 @@ shell variables. `--no-env-file` prevents Bun from preloading dotenv values ahea
 of Next's loader. No secret values are printed. Rerun safely after fixing an error;
 existing env files are never refreshed automatically. `bun run dev` already runs
 Sanity type generation through `predev`.
+
+If Vision reports `Unrecognized extension value in extension set` after updating
+an existing worktree, refresh the installed dependencies and restart the dev
+server. Bun can leave older nested CodeMirror copies behind during a regular
+install.
+
+```sh
+bun install --frozen-lockfile --force
+```
