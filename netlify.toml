@@ -17,3 +17,10 @@ publish = ".next"
 
   [build.environment]
   BUN_VERSION = "1.3.3"
+
+# Self-hosted font files never change in place; rename a file to ship a new
+# version. Lets browsers reuse them across visits without revalidating.
+[[headers]]
+for = "/fonts/*"
+  [headers.values]
+  Cache-Control = "public, max-age=31536000, immutable"

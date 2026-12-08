@@ -3,6 +3,9 @@
 import { ExternalLink, Mail, MessageCircle } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { CopyLink } from "@/components/ui/copy-link";
+// Only share actions raise toasts, so the toaster ships with them instead of
+// with every page.
+import { Toaster } from "@/components/ui/sonner";
 
 const SHARE_ACTIONS = [
   {
@@ -55,6 +58,7 @@ export default function SocialShare() {
           <CopyLink className="h-8 border bg-background px-3 text-sm hover:bg-accent hover:text-accent-foreground" />
         </div>
       </div>
+      <Toaster />
     </section>
   );
 }

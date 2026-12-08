@@ -40,6 +40,8 @@ export default function RootLayout({
     >
       <head>
         <meta content="Terrapreta" name="apple-mobile-web-app-title" />
+        {/* CMS images are served from Sanity's image CDN on every page. */}
+        <link href="https://cdn.sanity.io" rel="preconnect" />
         <link
           as="font"
           crossOrigin="anonymous"

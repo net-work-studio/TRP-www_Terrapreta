@@ -79,7 +79,9 @@ async function CachedLogos({ perspective, stega }: SanityFetchOptions) {
   });
 
   // Refresh the ticker even when no browser receives the Sanity Live event.
-  cacheLife({ revalidate: 300, expire: 600 });
+  // Long expiry keeps it stale-while-revalidate: visitors never wait on a
+  // blocking regeneration of the whole homepage.
+  cacheLife({ revalidate: 300, expire: 31_536_000 });
 
   return <LogosContent logos={logos} />;
 }

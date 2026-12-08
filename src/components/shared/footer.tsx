@@ -1,7 +1,7 @@
 import Link from "next/link";
 import type { StegaBranded } from "next-sanity";
 import Mark from "@/components/brand/mark";
-import { buttonVariants } from "@/components/ui/button";
+import { buttonVariants } from "@/components/ui/button-variants";
 import SanityImage from "@/components/ui/sanity-image";
 import { SITE_DEFAULTS } from "@/lib/constants";
 import { type SanityFetchOptions, sanityFetch } from "@/sanity/lib/live";

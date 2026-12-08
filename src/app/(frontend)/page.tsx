@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { JsonLd } from "@/components/shared/json-ld";
-import { buttonVariants } from "@/components/ui/button";
+import { buttonVariants } from "@/components/ui/button-variants";
 import { SITE_DEFAULTS } from "@/lib/constants";
 import { cn } from "@/lib/utils";
 import { getWebsitePageMetadata } from "@/lib/website-page-metadata";
