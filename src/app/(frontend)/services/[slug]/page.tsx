@@ -5,7 +5,7 @@ import { PortableText } from "next-sanity";
 import { ServiceClients } from "@/components/features/service-clients";
 import { BreadcrumbJsonLd } from "@/components/shared/breadcrumb-json-ld";
 import { JsonLd } from "@/components/shared/json-ld";
-import { buttonVariants } from "@/components/ui/button";
+import { buttonVariants } from "@/components/ui/button-variants";
 import { portableTextComponents } from "@/components/ui/portable-text-components";
 import SanityImage from "@/components/ui/sanity-image";
 import { SITE_DEFAULTS } from "@/lib/constants";
@@ -92,6 +92,7 @@ function ServicePageContent({
                 alt={service.name || ""}
                 className="z-0 h-full w-full rounded-md object-cover object-center"
                 fill
+                preload
                 quality={75}
                 sizes="(min-width: 1024px) 60vw, 100vw"
                 source={service.mainImage}

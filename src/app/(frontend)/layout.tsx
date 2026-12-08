@@ -1,6 +1,5 @@
 import Footer, { FooterFallback } from "@/components/shared/footer";
 import Header from "@/components/shared/header";
-import { Toaster } from "@/components/ui/sonner";
 import { DraftModeTools } from "@/lib/draft-mode-tools";
 import {
   getSanityRequestState,
@@ -33,7 +32,6 @@ export default async function FrontendLayout({
       <Header />
       <main className="mb-auto">{children}</main>
       {footer}
-      <Toaster />
       <SanityLive includeDrafts={isDraftMode} />
       {isDraftMode ? <DraftModeTools /> : null}
     </>

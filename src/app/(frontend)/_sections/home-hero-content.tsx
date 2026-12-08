@@ -7,7 +7,7 @@ import {
   type StegaBranded,
   stegaClean,
 } from "next-sanity";
-import { buttonVariants } from "@/components/ui/button";
+import { buttonVariants } from "@/components/ui/button-variants";
 import SanityImage from "@/components/ui/sanity-image";
 import { getInternalPageHref } from "@/lib/internal-page";
 import { cn } from "@/lib/utils";

@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import Mark from "@/components/brand/mark";
-import { Button, buttonVariants } from "@/components/ui/button";
+import { buttonVariants } from "@/components/ui/button-variants";
 
 export default function ErrorPage({
   error,
@@ -34,9 +34,16 @@ export default function ErrorPage({
         </div>
 
         <div className="flex flex-col gap-4 sm:flex-row">
-          <Button onClick={reset} size="lg">
+          {/* Native button: this boundary loads on every page, so it avoids
+              pulling the headless Button primitive into the initial bundle. */}
+          <button
+            className={buttonVariants({ size: "lg" })}
+            data-slot="button"
+            onClick={reset}
+            type="button"
+          >
             Try Again
-          </Button>
+          </button>
           <Link
             className={buttonVariants({ size: "lg", variant: "outline" })}
             href="/"

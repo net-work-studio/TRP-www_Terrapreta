@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import CalendarStefano from "@/components/features/calendar-stefano";
 import PageHeader from "@/components/shared/page-header";
-import { buttonVariants } from "@/components/ui/button";
+import { buttonVariants } from "@/components/ui/button-variants";
 import { SITE_DEFAULTS } from "@/lib/constants";
 import { getWebsitePageMetadata } from "@/lib/website-page-metadata";
 import { WEBSITE_PAGE_HEADING_DEFAULTS } from "@/lib/website-pages";

@@ -49,8 +49,9 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     }),
   ]);
 
-  // Bound staleness even when no browser is connected to Sanity Live.
-  cacheLife({ revalidate: 300, expire: 600 });
+  // Bound staleness even when no browser is connected to Sanity Live. Long
+  // expiry serves the cached sitemap while it regenerates in the background.
+  cacheLife({ revalidate: 300, expire: 31_536_000 });
   return getContentSitemap({
     pages: websitePages ?? [],
     projects: projects ?? [],

@@ -33,6 +33,18 @@ type GridItemInput = Omit<GridItemProps, "href" | "isFeatured"> & {
 
 const IMAGE_QUALITY = 75;
 const ASPECT_RATIO = 3 / 2;
+// Covers the first row on the widest (three-column) layout. The first image is
+// the likely LCP element, so it is preloaded.
+const ABOVE_FOLD_ITEMS = 3;
+
+type ImageLoadPriority = "preload" | "eager" | "lazy";
+
+function getImageLoadPriority(index: number): ImageLoadPriority {
+  if (index === 0) {
+    return "preload";
+  }
+  return index < ABOVE_FOLD_ITEMS ? "eager" : "lazy";
+}
 
 function GridItem({
   name,
@@ -40,8 +52,9 @@ function GridItem({
   tag,
   isFeatured,
   href,
+  imagePriority,
   publishingDate,
-}: GridItemProps) {
+}: GridItemProps & { imagePriority: ImageLoadPriority }) {
   if (!hasSanityImage(mainImage)) {
     return null;
   }
@@ -65,6 +78,8 @@ function GridItem({
               "transition-transform duration-300 group-hover:scale-103"
           )}
           fill
+          loading={imagePriority === "eager" ? "eager" : undefined}
+          preload={imagePriority === "preload"}
           quality={IMAGE_QUALITY}
           sizes={
             isFeatured
@@ -107,7 +122,7 @@ function GridItem({
 export default function PageGrid({ items }: { items: GridItemInput[] }) {
   return (
     <section className="container-site mx-auto grid w-full grid-cols-1 gap-x-5 gap-y-15 pb-40 md:grid-cols-2 lg:grid-cols-3">
-      {items.map((item) => {
+      {items.map((item, index) => {
         const href = getInternalPageHref(item.destination);
 
         return (
@@ -115,6 +130,7 @@ export default function PageGrid({ items }: { items: GridItemInput[] }) {
             key={item._id}
             {...item}
             href={href}
+            imagePriority={getImageLoadPriority(index)}
             isFeatured={
               stegaClean(item.gridDimension?.prominence) === "featured"
             }

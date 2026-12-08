@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import Mark from "@/components/brand/mark";
-import { buttonVariants } from "@/components/ui/button";
+import { buttonVariants } from "@/components/ui/button-variants";
 import { generateMetadata as generateMetadataHelper } from "@/lib/metadata";
 
 export const metadata: Metadata = generateMetadataHelper({
